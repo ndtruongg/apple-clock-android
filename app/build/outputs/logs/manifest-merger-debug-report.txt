@@ -1,0 +1,457 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:2:1-86:12
+INJECTED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:2:1-86:12
+INJECTED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:2:1-86:12
+INJECTED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:2:1-86:12
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /Users/truong/.gradle/caches/8.13/transforms/7977cad06f38e79810900d70c966658f/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/f18311d056a5081db3d8995deeff1dad/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/95b322433a0a8050881874b81c53f37b/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/aba83b619faa5be4f96e3238b7d610d7/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/20458554412a33831b43546bc1930309/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/68a6cfba83deaf3d035db2eb9e49c726/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/e8207d1df8693cabd84d96ee291ecac7/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/e5e7f1e08ebdc1186c441d12f4213f19/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/2a0e2468215ee3cfc5c7949c1e2447ba/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/cf46cf787770778c9f6c9b7c43e9789f/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/535f8174af776d7c4eef472a44d89417/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/7423184b81f2fb019e59d8b83553f8d0/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/852f527f729d14eb8b467d61e0c59f89/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/52e1fb406921a99742c50bf99e37d2aa/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/5a146138e5996c67da57991105617573/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:17:1-29:12
+MERGED from [androidx.activity:activity:1.10.1] /Users/truong/.gradle/caches/8.13/transforms/6a4dee272ce8c81631976dd213e5e29d/transformed/activity-1.10.1/AndroidManifest.xml:17:1-22:12
+MERGED from [io.github.d4viddf:hyperisland_kit:0.4.5] /Users/truong/.gradle/caches/8.13/transforms/0fdfa4a845a9699ea6d0db6790850219/transformed/hyperisland_kit-0.4.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/truong/.gradle/caches/8.13/transforms/744097e6d37fe4069daaf76586d03c97/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/b63de8b2daa7faedefdf9e6eca77ff5f/transformed/lifecycle-livedata-core-2.9.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/879f1db97f5b0b01325abd523624a4cf/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /Users/truong/.gradle/caches/8.13/transforms/a42d4cdd98bd9ab7724f5858246daa9e/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /Users/truong/.gradle/caches/8.13/transforms/1a7f541477c2b48bcfb67c803b2dbc95/transformed/savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/9979841fc02fe13f4a3dc517fe66fce7/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/265ba61ae1b1b1dcc29ffe44a4d47203/transformed/core-ktx-1.17.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/truong/.gradle/caches/8.13/transforms/c9c93d52293390835adfc16be0407aa6/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/truong/.gradle/caches/8.13/transforms/ef9f9ecf16d1bcaa7d353a69ddb11bf3/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/11cee04b4f1c8e2220945f295a68a160/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/8c4ea911827d8f2c9b42f128914e0db3/transformed/lifecycle-viewmodel-ktx-2.9.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/ee75784de4815366e37f89aa52dc7de6/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/1f2233b2a58af7a277c3746ca802acc7/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/91a659cf73d3aee947f491d4b81de3e2/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/truong/.gradle/caches/8.13/transforms/47d6f1ad0e6671d44b8dac1cf3cdbf2f/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/truong/.gradle/caches/8.13/transforms/c6380ea810b2b65843b5a5918d1229ca/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/f06f1bf130aef5091badd6d0d0249a0f/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/truong/.gradle/caches/8.13/transforms/d3252336b6a725aa8b46d112cb2a0807/transformed/activity-ktx-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.10.1] /Users/truong/.gradle/caches/8.13/transforms/0cf944e401f7caa028eb49621f73f42c/transformed/activity-compose-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/6da1ec245110b2dd216dd1ae562c4b77/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/7b4d1a020314929c99659bdd47e885c1/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/truong/.gradle/caches/8.13/transforms/e5efef7a8453b3b6bca35a144f7df49a/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/truong/.gradle/caches/8.13/transforms/3882e2e1d96521c943bd98d5c4bb8432/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/truong/.gradle/caches/8.13/transforms/e91ffd92c5a8ac6a9c41a7ed2b70112e/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/truong/.gradle/caches/8.13/transforms/36d51f9bcb8733d49a1d16303bf542e9/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/truong/.gradle/caches/8.13/transforms/8230fb84224d6e3e294247ec4381c7a3/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/truong/.gradle/caches/8.13/transforms/913eb3db39a0270401de51adaeaceab6/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/truong/.gradle/caches/8.13/transforms/0a7f91aac9f6baf5fd76cd3e7638418a/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:5:5-77
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:5:22-74
+uses-permission#android.permission.POST_PROMOTED_NOTIFICATIONS
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:6:5-86
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:6:22-83
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:7:22-76
+uses-permission#android.permission.USE_EXACT_ALARM
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:8:5-74
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:8:22-71
+uses-permission#android.permission.USE_FULL_SCREEN_INTENT
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:9:5-81
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:9:22-78
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:10:5-68
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:10:22-65
+uses-permission#android.permission.VIBRATE
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:11:5-66
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:11:22-63
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:12:5-81
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:12:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:13:5-77
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:13:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:14:5-92
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:14:22-89
+uses-permission#android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:15:5-89
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:15:22-86
+application
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:17:5-84:19
+INJECTED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:17:5-84:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/52e1fb406921a99742c50bf99e37d2aa/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/52e1fb406921a99742c50bf99e37d2aa/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/truong/.gradle/caches/8.13/transforms/e91ffd92c5a8ac6a9c41a7ed2b70112e/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/truong/.gradle/caches/8.13/transforms/e91ffd92c5a8ac6a9c41a7ed2b70112e/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/truong/.gradle/caches/8.13/transforms/36d51f9bcb8733d49a1d16303bf542e9/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/truong/.gradle/caches/8.13/transforms/36d51f9bcb8733d49a1d16303bf542e9/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:23:9-35
+	android:label
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:21:9-41
+	android:roundIcon
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:22:9-56
+	android:icon
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:20:9-51
+	android:allowBackup
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:19:9-35
+	android:theme
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:24:9-48
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:18:9-41
+activity#com.appleclock.android.MainActivity
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:26:9-35:20
+	android:launchMode
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:29:13-43
+	android:exported
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:28:13-36
+	android:theme
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:30:13-52
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:27:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:31:13-34:29
+action#android.intent.action.MAIN
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:32:17-69
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:32:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:33:17-77
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:33:27-74
+activity#com.appleclock.android.ui.ringing.AlarmRingingActivity
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:37:9-45:43
+	android:turnScreenOn
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:45:13-40
+	android:excludeFromRecents
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:39:13-46
+	android:showForAllUsers
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:42:13-43
+	android:launchMode
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:41:13-48
+	android:exported
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:40:13-37
+	android:showOnLockScreen
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:43:13-44
+	android:theme
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:44:13-52
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:38:13-60
+receiver#com.appleclock.android.receiver.AlarmReceiver
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:47:9-49:40
+	android:exported
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:49:13-37
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:48:13-51
+receiver#com.appleclock.android.receiver.BootReceiver
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:51:9-60:20
+	android:exported
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:53:13-36
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:52:13-50
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.LOCKED_BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:54:13-59:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:55:17-79
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:55:25-76
+action#android.intent.action.LOCKED_BOOT_COMPLETED
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:56:17-86
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:56:25-83
+action#android.intent.action.TIME_SET
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:57:17-73
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:57:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:58:17-81
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:58:25-78
+service#com.appleclock.android.service.AlarmRingingService
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:62:9-65:61
+	android:exported
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:64:13-37
+	android:foregroundServiceType
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:65:13-58
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:63:13-56
+service#com.appleclock.android.service.TimerForegroundService
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:67:9-74:19
+	android:exported
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:69:13-37
+	android:foregroundServiceType
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:70:13-55
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:68:13-59
+property#android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:71:13-73:71
+	android:value
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:73:17-68
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:72:17-76
+service#com.appleclock.android.service.StopwatchForegroundService
+ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:76:9-83:19
+	android:exported
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:78:13-37
+	android:foregroundServiceType
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:79:13-55
+	android:name
+		ADDED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:77:13-63
+uses-sdk
+INJECTED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml
+INJECTED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /Users/truong/.gradle/caches/8.13/transforms/7977cad06f38e79810900d70c966658f/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /Users/truong/.gradle/caches/8.13/transforms/7977cad06f38e79810900d70c966658f/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/f18311d056a5081db3d8995deeff1dad/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/f18311d056a5081db3d8995deeff1dad/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/95b322433a0a8050881874b81c53f37b/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/95b322433a0a8050881874b81c53f37b/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/aba83b619faa5be4f96e3238b7d610d7/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/aba83b619faa5be4f96e3238b7d610d7/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/20458554412a33831b43546bc1930309/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/20458554412a33831b43546bc1930309/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/68a6cfba83deaf3d035db2eb9e49c726/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/68a6cfba83deaf3d035db2eb9e49c726/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/e8207d1df8693cabd84d96ee291ecac7/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/e8207d1df8693cabd84d96ee291ecac7/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/e5e7f1e08ebdc1186c441d12f4213f19/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/e5e7f1e08ebdc1186c441d12f4213f19/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/2a0e2468215ee3cfc5c7949c1e2447ba/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/2a0e2468215ee3cfc5c7949c1e2447ba/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/cf46cf787770778c9f6c9b7c43e9789f/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/cf46cf787770778c9f6c9b7c43e9789f/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/535f8174af776d7c4eef472a44d89417/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/535f8174af776d7c4eef472a44d89417/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/7423184b81f2fb019e59d8b83553f8d0/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/7423184b81f2fb019e59d8b83553f8d0/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/852f527f729d14eb8b467d61e0c59f89/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/852f527f729d14eb8b467d61e0c59f89/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/52e1fb406921a99742c50bf99e37d2aa/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/52e1fb406921a99742c50bf99e37d2aa/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/5a146138e5996c67da57991105617573/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/5a146138e5996c67da57991105617573/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] /Users/truong/.gradle/caches/8.13/transforms/6a4dee272ce8c81631976dd213e5e29d/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] /Users/truong/.gradle/caches/8.13/transforms/6a4dee272ce8c81631976dd213e5e29d/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [io.github.d4viddf:hyperisland_kit:0.4.5] /Users/truong/.gradle/caches/8.13/transforms/0fdfa4a845a9699ea6d0db6790850219/transformed/hyperisland_kit-0.4.5/AndroidManifest.xml:5:5-44
+MERGED from [io.github.d4viddf:hyperisland_kit:0.4.5] /Users/truong/.gradle/caches/8.13/transforms/0fdfa4a845a9699ea6d0db6790850219/transformed/hyperisland_kit-0.4.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/truong/.gradle/caches/8.13/transforms/744097e6d37fe4069daaf76586d03c97/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/truong/.gradle/caches/8.13/transforms/744097e6d37fe4069daaf76586d03c97/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/b63de8b2daa7faedefdf9e6eca77ff5f/transformed/lifecycle-livedata-core-2.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/b63de8b2daa7faedefdf9e6eca77ff5f/transformed/lifecycle-livedata-core-2.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/879f1db97f5b0b01325abd523624a4cf/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/879f1db97f5b0b01325abd523624a4cf/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /Users/truong/.gradle/caches/8.13/transforms/a42d4cdd98bd9ab7724f5858246daa9e/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /Users/truong/.gradle/caches/8.13/transforms/a42d4cdd98bd9ab7724f5858246daa9e/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /Users/truong/.gradle/caches/8.13/transforms/1a7f541477c2b48bcfb67c803b2dbc95/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /Users/truong/.gradle/caches/8.13/transforms/1a7f541477c2b48bcfb67c803b2dbc95/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/9979841fc02fe13f4a3dc517fe66fce7/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/9979841fc02fe13f4a3dc517fe66fce7/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/265ba61ae1b1b1dcc29ffe44a4d47203/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/265ba61ae1b1b1dcc29ffe44a4d47203/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/truong/.gradle/caches/8.13/transforms/c9c93d52293390835adfc16be0407aa6/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/truong/.gradle/caches/8.13/transforms/c9c93d52293390835adfc16be0407aa6/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/truong/.gradle/caches/8.13/transforms/ef9f9ecf16d1bcaa7d353a69ddb11bf3/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/truong/.gradle/caches/8.13/transforms/ef9f9ecf16d1bcaa7d353a69ddb11bf3/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/11cee04b4f1c8e2220945f295a68a160/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/11cee04b4f1c8e2220945f295a68a160/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/8c4ea911827d8f2c9b42f128914e0db3/transformed/lifecycle-viewmodel-ktx-2.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/8c4ea911827d8f2c9b42f128914e0db3/transformed/lifecycle-viewmodel-ktx-2.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/ee75784de4815366e37f89aa52dc7de6/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/ee75784de4815366e37f89aa52dc7de6/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/1f2233b2a58af7a277c3746ca802acc7/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/1f2233b2a58af7a277c3746ca802acc7/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/91a659cf73d3aee947f491d4b81de3e2/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/91a659cf73d3aee947f491d4b81de3e2/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/truong/.gradle/caches/8.13/transforms/47d6f1ad0e6671d44b8dac1cf3cdbf2f/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/truong/.gradle/caches/8.13/transforms/47d6f1ad0e6671d44b8dac1cf3cdbf2f/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/truong/.gradle/caches/8.13/transforms/c6380ea810b2b65843b5a5918d1229ca/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/truong/.gradle/caches/8.13/transforms/c6380ea810b2b65843b5a5918d1229ca/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/f06f1bf130aef5091badd6d0d0249a0f/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/f06f1bf130aef5091badd6d0d0249a0f/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/truong/.gradle/caches/8.13/transforms/d3252336b6a725aa8b46d112cb2a0807/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/truong/.gradle/caches/8.13/transforms/d3252336b6a725aa8b46d112cb2a0807/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /Users/truong/.gradle/caches/8.13/transforms/0cf944e401f7caa028eb49621f73f42c/transformed/activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /Users/truong/.gradle/caches/8.13/transforms/0cf944e401f7caa028eb49621f73f42c/transformed/activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/6da1ec245110b2dd216dd1ae562c4b77/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/6da1ec245110b2dd216dd1ae562c4b77/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/7b4d1a020314929c99659bdd47e885c1/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/7b4d1a020314929c99659bdd47e885c1/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/truong/.gradle/caches/8.13/transforms/e5efef7a8453b3b6bca35a144f7df49a/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/truong/.gradle/caches/8.13/transforms/e5efef7a8453b3b6bca35a144f7df49a/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/truong/.gradle/caches/8.13/transforms/3882e2e1d96521c943bd98d5c4bb8432/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/truong/.gradle/caches/8.13/transforms/3882e2e1d96521c943bd98d5c4bb8432/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/truong/.gradle/caches/8.13/transforms/e91ffd92c5a8ac6a9c41a7ed2b70112e/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/truong/.gradle/caches/8.13/transforms/e91ffd92c5a8ac6a9c41a7ed2b70112e/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/truong/.gradle/caches/8.13/transforms/36d51f9bcb8733d49a1d16303bf542e9/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/truong/.gradle/caches/8.13/transforms/36d51f9bcb8733d49a1d16303bf542e9/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/truong/.gradle/caches/8.13/transforms/8230fb84224d6e3e294247ec4381c7a3/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/truong/.gradle/caches/8.13/transforms/8230fb84224d6e3e294247ec4381c7a3/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/truong/.gradle/caches/8.13/transforms/913eb3db39a0270401de51adaeaceab6/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/truong/.gradle/caches/8.13/transforms/913eb3db39a0270401de51adaeaceab6/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/truong/.gradle/caches/8.13/transforms/0a7f91aac9f6baf5fd76cd3e7638418a/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/truong/.gradle/caches/8.13/transforms/0a7f91aac9f6baf5fd76cd3e7638418a/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/52e1fb406921a99742c50bf99e37d2aa/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/52e1fb406921a99742c50bf99e37d2aa/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/52e1fb406921a99742c50bf99e37d2aa/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:23:9-26:79
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:26:13-76
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:24:13-63
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/truong/.gradle/caches/8.13/transforms/36d51f9bcb8733d49a1d16303bf542e9/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/truong/.gradle/caches/8.13/transforms/36d51f9bcb8733d49a1d16303bf542e9/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+permission#com.appleclock.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+uses-permission#com.appleclock.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/truong/.gradle/caches/8.13/transforms/d19aab0cba0aa8629fbcb44f0ff74bee/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

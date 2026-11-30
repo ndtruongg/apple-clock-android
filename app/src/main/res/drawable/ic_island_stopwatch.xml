@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Subtle dark badge for Hyper Island capsule -->
+    <path
+        android:fillColor="#2C2C2E"
+        android:pathData="M18,2a16,16 0 1,0 0,32a16,16 0 1,0 0,-32z" />
+    <!-- Outer dial -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,9c-4.97,0 -9,4.03 -9,9s4.03,9 9,9 9,-4.03 9,-9 -4.03,-9 -9,-9zM18,25c-3.87,0 -7,-3.13 -7,-7s3.13,-7 7,-7 7,3.13 7,7 -3.13,7 -7,7z" />
+    <!-- Sweeping orange hand -->
+    <path
+        android:strokeColor="#FF9F0A"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M18,18 L22.5,13.5" />
+    <path
+        android:fillColor="#FF9F0A"
+        android:pathData="M18,16.5a1.5,1.5 0 1,0 0,3a1.5,1.5 0 1,0 0,-3z" />
+</vector>

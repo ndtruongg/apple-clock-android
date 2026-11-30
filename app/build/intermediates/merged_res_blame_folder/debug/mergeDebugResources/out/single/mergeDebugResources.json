@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.appleclock.android.app-debug-49:/drawable_ic_stat_alarm.xml.flat",
+        "source": "com.appleclock.android.app-main-51:/drawable/ic_stat_alarm.xml"
+    },
+    {
+        "merged": "com.appleclock.android.app-debug-49:/drawable_ic_island_timer.xml.flat",
+        "source": "com.appleclock.android.app-main-51:/drawable/ic_island_timer.xml"
+    },
+    {
+        "merged": "com.appleclock.android.app-debug-49:/drawable_ic_stat_timer.xml.flat",
+        "source": "com.appleclock.android.app-main-51:/drawable/ic_stat_timer.xml"
+    },
+    {
+        "merged": "com.appleclock.android.app-debug-49:/drawable_ic_launcher_clock.xml.flat",
+        "source": "com.appleclock.android.app-main-51:/drawable/ic_launcher_clock.xml"
+    },
+    {
+        "merged": "com.appleclock.android.app-debug-49:/drawable_ic_island_stopwatch.xml.flat",
+        "source": "com.appleclock.android.app-main-51:/drawable/ic_island_stopwatch.xml"
+    }
+]

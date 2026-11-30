@@ -1,0 +1,9 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_island_stopwatch
+drawable ic_island_timer
+drawable ic_launcher_clock
+drawable ic_stat_alarm
+drawable ic_stat_timer
+string app_name
+style Theme.AppleClock

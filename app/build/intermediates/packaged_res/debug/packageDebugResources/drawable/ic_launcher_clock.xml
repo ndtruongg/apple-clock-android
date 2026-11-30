@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- iOS Clock dark rounded background -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- White clock dial -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,14a40,40 0 1,0 0,80a40,40 0 1,0 0,-80z" />
+    <!-- Hour hand (10:10 style) -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,54 L39,43" />
+    <!-- Minute hand -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,54 L73,37" />
+    <!-- iOS Orange second hand -->
+    <path
+        android:strokeColor="#FF9F0A"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M54,62 L54,23" />
+    <!-- Center pin -->
+    <path
+        android:fillColor="#FF9F0A"
+        android:pathData="M54,51a3,3 0 1,0 0,6a3,3 0 1,0 0,-6z" />
+</vector>
