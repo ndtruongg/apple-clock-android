@@ -3,15 +3,25 @@ package com.appleclock.android.ui.components
 import android.media.Ringtone
 import android.media.RingtoneManager
 import android.net.Uri
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.snapping.rememberSnapFlingBehavior
 import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -35,12 +45,18 @@ import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Alarm
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -196,7 +212,8 @@ enum class IosButtonStyle {
 }
 
 /**
- * Signature Apple Clock double-ring circular action button (80dp diameter).
+ * Signature Apple Clock double-ring circular action button (80dp diameter)
+ * with subtle iOS spring press-scale feedback.
  */
 @Composable
 fun IosCircularButton(
@@ -215,15 +232,32 @@ fun IosCircularButton(
         else -> IosColors.GrayButton to Color.White
     }
 
+    val interactionSource = remember { MutableInteractionSource() }
+    val isPressed by interactionSource.collectIsPressedAsState()
+    val scale by animateFloatAsState(
+        targetValue = if (isPressed && enabled) 0.93f else 1f,
+        animationSpec = spring(
+            dampingRatio = Spring.DampingRatioMediumBouncy,
+            stiffness = Spring.StiffnessMedium
+        ),
+        label = "circularBtnScale"
+    )
+
     Box(
         modifier = modifier
             .size(size)
+            .scale(scale)
             .clip(CircleShape)
             .border(width = 1.5.dp, color = fillColor, shape = CircleShape)
             .padding(3.5.dp)
             .clip(CircleShape)
             .background(fillColor)
-            .clickable(enabled = enabled, onClick = onClick),
+            .clickable(
+                interactionSource = interactionSource,
+                indication = null,
+                enabled = enabled,
+                onClick = onClick
+            ),
         contentAlignment = Alignment.Center
     ) {
         Text(
@@ -473,50 +507,151 @@ fun AppleMiniAnalogClock(
 }
 
 /**
- * iOS-style bottom sheet modal that respects status bar, navigation bar, and keyboard insets,
- * and never intercepts vertical scrolling or wheel-picker drags to dismiss accidentally.
+ * iOS-style floating pill toast for confirmations (e.g., time remaining until next alarm).
+ */
+@Composable
+fun IosToastPill(
+    message: String?,
+    modifier: Modifier = Modifier
+) {
+    var displayedMessage by remember { mutableStateOf(message.orEmpty()) }
+    if (message != null) {
+        displayedMessage = message
+    }
+
+    AnimatedVisibility(
+        visible = message != null,
+        enter = slideInVertically(
+            initialOffsetY = { it / 2 },
+            animationSpec = spring(
+                dampingRatio = Spring.DampingRatioLowBouncy,
+                stiffness = Spring.StiffnessMediumLow
+            )
+        ) + fadeIn(animationSpec = tween(200)),
+        exit = slideOutVertically(
+            targetOffsetY = { it / 2 },
+            animationSpec = tween(180, easing = FastOutSlowInEasing)
+        ) + fadeOut(animationSpec = tween(180)),
+        modifier = modifier
+    ) {
+        Row(
+            modifier = Modifier
+                .padding(horizontal = 20.dp)
+                .shadow(elevation = 12.dp, shape = RoundedCornerShape(24.dp))
+                .clip(RoundedCornerShape(24.dp))
+                .background(Color(0xF0242426))
+                .border(width = 0.75.dp, color = Color(0xFF3E3E42), shape = RoundedCornerShape(24.dp))
+                .padding(horizontal = 16.dp, vertical = 12.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            Icon(
+                imageVector = Icons.Default.Alarm,
+                contentDescription = null,
+                tint = IosColors.Orange,
+                modifier = Modifier.size(18.dp)
+            )
+            Text(
+                text = displayedMessage,
+                color = Color.White,
+                fontSize = 14.sp,
+                fontWeight = FontWeight.Medium
+            )
+        }
+    }
+}
+
+/**
+ * iOS-style bottom sheet modal with smooth slide-up / slide-down and scrim fade animations.
+ * Respects status bar, navigation bar, and keyboard insets, and never intercepts vertical scrolling
+ * or wheel-picker drags to dismiss accidentally.
  */
 @Composable
 fun IosModalSheet(
     onDismissRequest: () -> Unit,
     heightFraction: Float = 0.92f,
-    content: @Composable () -> Unit
+    content: @Composable (dismissAnimated: () -> Unit) -> Unit
 ) {
+    val scope = rememberCoroutineScope()
+    var visible by remember { mutableStateOf(false) }
+    var isDismissing by remember { mutableStateOf(false) }
+
+    LaunchedEffect(Unit) {
+        visible = true
+    }
+
+    val triggerDismiss: () -> Unit = remember(onDismissRequest) {
+        {
+            if (!isDismissing) {
+                isDismissing = true
+                visible = false
+                scope.launch {
+                    delay(230L)
+                    onDismissRequest()
+                }
+            }
+        }
+    }
+
     Dialog(
-        onDismissRequest = onDismissRequest,
+        onDismissRequest = triggerDismiss,
         properties = DialogProperties(
             usePlatformDefaultWidth = false,
             decorFitsSystemWindows = false
         )
     ) {
         Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .background(Color.Black.copy(alpha = 0.55f))
-                .clickable(
-                    interactionSource = remember { MutableInteractionSource() },
-                    indication = null,
-                    onClick = onDismissRequest
-                ),
+            modifier = Modifier.fillMaxSize(),
             contentAlignment = Alignment.BottomCenter
         ) {
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .statusBarsPadding()
-                    .padding(top = 12.dp)
-                    .fillMaxHeight(heightFraction)
-                    .clip(RoundedCornerShape(topStart = 18.dp, topEnd = 18.dp))
-                    .background(IosColors.SurfaceModal)
-                    .clickable(
-                        interactionSource = remember { MutableInteractionSource() },
-                        indication = null,
-                        onClick = {}
-                    )
-                    .navigationBarsPadding()
-                    .imePadding()
+            // Animated dark translucent scrim
+            AnimatedVisibility(
+                visible = visible,
+                enter = fadeIn(animationSpec = tween(240)),
+                exit = fadeOut(animationSpec = tween(210))
             ) {
-                content()
+                Box(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .background(Color.Black.copy(alpha = 0.58f))
+                        .clickable(
+                            interactionSource = remember { MutableInteractionSource() },
+                            indication = null,
+                            onClick = triggerDismiss
+                        )
+                )
+            }
+
+            // Animated sliding iOS sheet
+            AnimatedVisibility(
+                visible = visible,
+                enter = slideInVertically(
+                    initialOffsetY = { it },
+                    animationSpec = tween(durationMillis = 300, easing = FastOutSlowInEasing)
+                ),
+                exit = slideOutVertically(
+                    targetOffsetY = { it },
+                    animationSpec = tween(durationMillis = 220, easing = FastOutSlowInEasing)
+                )
+            ) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .statusBarsPadding()
+                        .padding(top = 12.dp)
+                        .fillMaxHeight(heightFraction)
+                        .clip(RoundedCornerShape(topStart = 18.dp, topEnd = 18.dp))
+                        .background(IosColors.SurfaceModal)
+                        .clickable(
+                            interactionSource = remember { MutableInteractionSource() },
+                            indication = null,
+                            onClick = {}
+                        )
+                        .navigationBarsPadding()
+                        .imePadding()
+                ) {
+                    content(triggerDismiss)
+                }
             }
         }
     }
@@ -549,7 +684,7 @@ fun IosSoundPickerSheet(
             onDismiss()
         },
         heightFraction = 0.85f
-    ) {
+    ) { dismissSheet ->
         Column(
             modifier = Modifier
                 .fillMaxSize()
@@ -568,7 +703,7 @@ fun IosSoundPickerSheet(
                     fontSize = 17.sp,
                     modifier = Modifier.clickable {
                         previewRingtone?.runCatching { stop() }
-                        onDismiss()
+                        dismissSheet()
                     }
                 )
                 Text(
@@ -584,7 +719,7 @@ fun IosSoundPickerSheet(
                     fontWeight = FontWeight.SemiBold,
                     modifier = Modifier.clickable {
                         previewRingtone?.runCatching { stop() }
-                        onDismiss()
+                        dismissSheet()
                     }
                 )
             }

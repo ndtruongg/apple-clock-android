@@ -1,5 +1,10 @@
 package com.appleclock.android.ui.worldclock
 
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.expandHorizontally
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkHorizontally
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -151,18 +156,20 @@ fun WorldClockScreen(
         } else {
             LazyColumn(modifier = Modifier.fillMaxSize()) {
                 itemsIndexed(cities, key = { _, item -> item.id }) { index, city ->
-                    WorldCityRow(
-                        city = city,
-                        nowInstant = nowInstant,
-                        isEditing = isEditing,
-                        showAnalog = showAnalogFaces,
-                        canMoveUp = index > 0,
-                        canMoveDown = index < cities.lastIndex,
-                        onDelete = { onRemoveCity(city.id) },
-                        onMoveUp = { onMoveCity(index, index - 1) },
-                        onMoveDown = { onMoveCity(index, index + 1) }
-                    )
-                    IosDivider(startIndent = 16.dp)
+                    Column(modifier = Modifier.animateItem()) {
+                        WorldCityRow(
+                            city = city,
+                            nowInstant = nowInstant,
+                            isEditing = isEditing,
+                            showAnalog = showAnalogFaces,
+                            canMoveUp = index > 0,
+                            canMoveDown = index < cities.lastIndex,
+                            onDelete = { onRemoveCity(city.id) },
+                            onMoveUp = { onMoveCity(index, index - 1) },
+                            onMoveDown = { onMoveCity(index, index + 1) }
+                        )
+                        IosDivider(startIndent = 16.dp)
+                    }
                 }
                 item { Spacer(modifier = Modifier.height(24.dp)) }
             }
@@ -172,10 +179,7 @@ fun WorldClockScreen(
     if (showAddCitySheet) {
         AddCityBottomSheet(
             existingIds = cities.map { it.id }.toSet(),
-            onSelectCity = { city ->
-                onAddCity(city)
-                showAddCitySheet = false
-            },
+            onSelectCity = { city -> onAddCity(city) },
             onDismiss = { showAddCitySheet = false }
         )
     }
@@ -210,23 +214,29 @@ private fun WorldCityRow(
             .padding(horizontal = 16.dp, vertical = 14.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
-        if (isEditing) {
-            Box(
-                modifier = Modifier
-                    .size(24.dp)
-                    .clip(CircleShape)
-                    .background(IosColors.Red)
-                    .clickable(onClick = onDelete),
-                contentAlignment = Alignment.Center
-            ) {
-                Icon(
-                    imageVector = Icons.Default.Remove,
-                    contentDescription = "Delete ${city.cityName}",
-                    tint = Color.White,
-                    modifier = Modifier.size(16.dp)
-                )
+        AnimatedVisibility(
+            visible = isEditing,
+            enter = expandHorizontally() + fadeIn(),
+            exit = shrinkHorizontally() + fadeOut()
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Box(
+                    modifier = Modifier
+                        .size(24.dp)
+                        .clip(CircleShape)
+                        .background(IosColors.Red)
+                        .clickable(onClick = onDelete),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.Remove,
+                        contentDescription = "Delete ${city.cityName}",
+                        tint = Color.White,
+                        modifier = Modifier.size(16.dp)
+                    )
+                }
+                Spacer(modifier = Modifier.width(12.dp))
             }
-            Spacer(modifier = Modifier.width(12.dp))
         }
 
         Column(modifier = Modifier.weight(1f)) {
@@ -312,7 +322,7 @@ private fun AddCityBottomSheet(
     IosModalSheet(
         onDismissRequest = onDismiss,
         heightFraction = 0.92f
-    ) {
+    ) { dismissSheet ->
         Column(modifier = Modifier.fillMaxSize()) {
             Text(
                 text = "Choose a City",
@@ -378,7 +388,7 @@ private fun AddCityBottomSheet(
                     text = "Cancel",
                     color = IosColors.Orange,
                     fontSize = 17.sp,
-                    modifier = Modifier.clickable(onClick = onDismiss)
+                    modifier = Modifier.clickable(onClick = dismissSheet)
                 )
             }
 
@@ -390,7 +400,10 @@ private fun AddCityBottomSheet(
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .clickable { onSelectCity(city) }
+                            .clickable {
+                                onSelectCity(city)
+                                dismissSheet()
+                            }
                             .padding(horizontal = 16.dp, vertical = 14.dp),
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically

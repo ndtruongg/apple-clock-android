@@ -110,4 +110,36 @@ object AlarmCalculator {
         val period = if (isPm) "PM" else "AM"
         return timePart to period
     }
+
+    /**
+     * Formats human-readable English time remaining until an alarm rings, e.g.:
+     * "Alarm set for 7 hours and 15 minutes from now"
+     */
+    fun formatTimeUntilAlarm(
+        triggerEpochMillis: Long,
+        nowEpochMillis: Long = System.currentTimeMillis()
+    ): String {
+        val diffMs = (triggerEpochMillis - nowEpochMillis).coerceAtLeast(0L)
+        val totalMinutes = diffMs / 60_000L
+        if (totalMinutes < 1L) {
+            return "Alarm set for less than 1 minute from now"
+        }
+
+        val days = totalMinutes / (24L * 60L)
+        val hours = (totalMinutes % (24L * 60L)) / 60L
+        val minutes = totalMinutes % 60L
+
+        val parts = buildList {
+            if (days > 0L) add(if (days == 1L) "1 day" else "$days days")
+            if (hours > 0L) add(if (hours == 1L) "1 hour" else "$hours hours")
+            if (minutes > 0L) add(if (minutes == 1L) "1 minute" else "$minutes minutes")
+        }
+
+        val joined = when (parts.size) {
+            1 -> parts[0]
+            2 -> "${parts[0]} and ${parts[1]}"
+            else -> "${parts[0]}, ${parts[1]} and ${parts[2]}"
+        }
+        return "Alarm set for $joined from now"
+    }
 }

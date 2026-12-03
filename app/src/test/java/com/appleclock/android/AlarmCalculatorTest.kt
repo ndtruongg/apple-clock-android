@@ -86,4 +86,29 @@ class AlarmCalculatorTest {
         assertEquals("05:00", TimerForegroundService.formatCountdown(300_000L))
         assertEquals("1:00:01", TimerForegroundService.formatCountdown(3_600_100L))
     }
+
+    @Test
+    fun formatTimeUntilAlarmHandlesMinutesHoursAndDays() {
+        val now = 1_700_000_000_000L
+        assertEquals(
+            "Alarm set for less than 1 minute from now",
+            AlarmCalculator.formatTimeUntilAlarm(now + 45_000L, now)
+        )
+        assertEquals(
+            "Alarm set for 1 minute from now",
+            AlarmCalculator.formatTimeUntilAlarm(now + 60_000L, now)
+        )
+        assertEquals(
+            "Alarm set for 25 minutes from now",
+            AlarmCalculator.formatTimeUntilAlarm(now + 25 * 60_000L, now)
+        )
+        assertEquals(
+            "Alarm set for 7 hours and 15 minutes from now",
+            AlarmCalculator.formatTimeUntilAlarm(now + (7 * 60 + 15) * 60_000L, now)
+        )
+        assertEquals(
+            "Alarm set for 2 days, 5 hours and 10 minutes from now",
+            AlarmCalculator.formatTimeUntilAlarm(now + ((2 * 24 + 5) * 60 + 10) * 60_000L, now)
+        )
+    }
 }

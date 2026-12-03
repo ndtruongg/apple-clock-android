@@ -5,6 +5,11 @@ import android.media.RingtoneManager
 import android.net.Uri
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.expandHorizontally
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkHorizontally
 import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
@@ -203,17 +208,19 @@ fun AlarmsScreen(
                 }
             } else {
                 items(alarms, key = { it.id }) { alarm ->
-                    AlarmRow(
-                        alarm = alarm,
-                        isEditing = isEditing,
-                        onToggle = { enabled -> onToggleAlarm(alarm.id, enabled) },
-                        onClick = {
-                            editingAlarm = alarm
-                            showAlarmEditor = true
-                        },
-                        onDelete = { onDeleteAlarm(alarm.id) }
-                    )
-                    IosDivider(startIndent = 16.dp)
+                    Column(modifier = Modifier.animateItem()) {
+                        AlarmRow(
+                            alarm = alarm,
+                            isEditing = isEditing,
+                            onToggle = { enabled -> onToggleAlarm(alarm.id, enabled) },
+                            onClick = {
+                                editingAlarm = alarm
+                                showAlarmEditor = true
+                            },
+                            onDelete = { onDeleteAlarm(alarm.id) }
+                        )
+                        IosDivider(startIndent = 16.dp)
+                    }
                 }
             }
 
@@ -224,14 +231,8 @@ fun AlarmsScreen(
     if (showAlarmEditor) {
         AlarmEditorSheet(
             initialAlarm = editingAlarm,
-            onSave = { saved ->
-                onSaveAlarm(saved)
-                showAlarmEditor = false
-            },
-            onDelete = { id ->
-                onDeleteAlarm(id)
-                showAlarmEditor = false
-            },
+            onSave = { saved -> onSaveAlarm(saved) },
+            onDelete = { id -> onDeleteAlarm(id) },
             onDismiss = { showAlarmEditor = false }
         )
     }
@@ -239,10 +240,7 @@ fun AlarmsScreen(
     if (showSleepEditor) {
         SleepScheduleEditorSheet(
             schedule = sleepSchedule,
-            onSave = { updated ->
-                onUpdateSleepSchedule(updated)
-                showSleepEditor = false
-            },
+            onSave = { updated -> onUpdateSleepSchedule(updated) },
             onDismiss = { showSleepEditor = false }
         )
     }
@@ -349,23 +347,29 @@ private fun AlarmRow(
             .padding(horizontal = 16.dp, vertical = 12.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
-        if (isEditing) {
-            Box(
-                modifier = Modifier
-                    .size(24.dp)
-                    .clip(CircleShape)
-                    .background(IosColors.Red)
-                    .clickable(onClick = onDelete),
-                contentAlignment = Alignment.Center
-            ) {
-                Icon(
-                    imageVector = Icons.Default.Remove,
-                    contentDescription = "Delete alarm",
-                    tint = Color.White,
-                    modifier = Modifier.size(16.dp)
-                )
+        AnimatedVisibility(
+            visible = isEditing,
+            enter = expandHorizontally() + fadeIn(),
+            exit = shrinkHorizontally() + fadeOut()
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Box(
+                    modifier = Modifier
+                        .size(24.dp)
+                        .clip(CircleShape)
+                        .background(IosColors.Red)
+                        .clickable(onClick = onDelete),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.Remove,
+                        contentDescription = "Delete alarm",
+                        tint = Color.White,
+                        modifier = Modifier.size(16.dp)
+                    )
+                }
+                Spacer(modifier = Modifier.width(12.dp))
             }
-            Spacer(modifier = Modifier.width(12.dp))
         }
 
         Column(modifier = Modifier.weight(1f)) {
@@ -436,15 +440,9 @@ private fun AlarmEditorSheet(
     val periods = remember { listOf("AM", "PM") }
 
     IosModalSheet(
-        onDismissRequest = {
-            if (currentPage != AlarmEditorPage.Main) {
-                currentPage = AlarmEditorPage.Main
-            } else {
-                onDismiss()
-            }
-        },
+        onDismissRequest = onDismiss,
         heightFraction = 0.92f
-    ) {
+    ) { dismissSheet ->
         BackHandler(enabled = currentPage != AlarmEditorPage.Main) {
             currentPage = AlarmEditorPage.Main
         }
@@ -476,7 +474,7 @@ private fun AlarmEditorSheet(
                                 fontSize = 17.sp,
                                 modifier = Modifier
                                     .align(Alignment.CenterStart)
-                                    .clickable(onClick = onDismiss)
+                                    .clickable(onClick = dismissSheet)
                             )
                             Text(
                                 text = if (initialAlarm == null) "Add Alarm" else "Edit Alarm",
@@ -511,6 +509,7 @@ private fun AlarmEditorSheet(
                                             snoozeEnabled = snoozeEnabled
                                         )
                                         onSave(item)
+                                        dismissSheet()
                                     }
                             )
                         }
@@ -664,7 +663,10 @@ private fun AlarmEditorSheet(
                                         .padding(horizontal = 16.dp)
                                         .clip(RoundedCornerShape(12.dp))
                                         .background(IosColors.SurfaceElevated)
-                                        .clickable { onDelete(initialAlarm.id) }
+                                        .clickable {
+                                            onDelete(initialAlarm.id)
+                                            dismissSheet()
+                                        }
                                         .padding(vertical = 14.dp),
                                     contentAlignment = Alignment.Center
                                 ) {
@@ -930,15 +932,9 @@ private fun SleepScheduleEditorSheet(
     val periods = remember { listOf("AM", "PM") }
 
     IosModalSheet(
-        onDismissRequest = {
-            if (currentPage != SleepEditorPage.Main) {
-                currentPage = SleepEditorPage.Main
-            } else {
-                onDismiss()
-            }
-        },
+        onDismissRequest = onDismiss,
         heightFraction = 0.92f
-    ) {
+    ) { dismissSheet ->
         BackHandler(enabled = currentPage != SleepEditorPage.Main) {
             currentPage = SleepEditorPage.Main
         }
@@ -969,7 +965,7 @@ private fun SleepScheduleEditorSheet(
                                 fontSize = 17.sp,
                                 modifier = Modifier
                                     .align(Alignment.CenterStart)
-                                    .clickable(onClick = onDismiss)
+                                    .clickable(onClick = dismissSheet)
                             )
                             Text(
                                 text = "Wake Up Alarm",
@@ -1003,6 +999,7 @@ private fun SleepScheduleEditorSheet(
                                                 snoozeEnabled = snoozeEnabled
                                             )
                                         )
+                                        dismissSheet()
                                     }
                             )
                         }

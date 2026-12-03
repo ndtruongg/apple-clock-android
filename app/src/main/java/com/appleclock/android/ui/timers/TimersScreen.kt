@@ -1,5 +1,12 @@
 package com.appleclock.android.ui.timers
 
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -142,25 +149,36 @@ fun TimersScreen(
             }
         }
 
-        if (activeFocusedTimer != null) {
-            HyperIslandPermissionBanner()
-            // Focused Circular Countdown View (classic Apple Clock Timer screen)
-            FocusedTimerRingView(
-                timer = activeFocusedTimer,
-                otherTimers = timers.filter { it.id != activeFocusedTimer.id },
-                nowEpochMs = nowEpochMs,
-                onPauseOrResume = onPauseOrResume,
-                onCancel = { id ->
-                    onCancelTimer(id)
-                    if (id == activeFocusedTimer.id) {
-                        focusedTimerId = null
-                    }
-                },
-                onSelectTimer = { id -> focusedTimerId = id }
-            )
-        } else {
-            // Setup + Active Timers List + Recents
-            LazyColumn(modifier = Modifier.fillMaxSize()) {
+        AnimatedContent(
+            targetState = activeFocusedTimer != null,
+            transitionSpec = {
+                (fadeIn(tween(220)) + scaleIn(initialScale = 0.96f, animationSpec = tween(220)))
+                    .togetherWith(fadeOut(tween(180)) + scaleOut(targetScale = 0.96f, animationSpec = tween(180)))
+            },
+            label = "timerModeTransition",
+            modifier = Modifier.weight(1f)
+        ) { showingFocused ->
+            if (showingFocused && activeFocusedTimer != null) {
+                Column(modifier = Modifier.fillMaxSize()) {
+                    HyperIslandPermissionBanner()
+                    // Focused Circular Countdown View (classic Apple Clock Timer screen)
+                    FocusedTimerRingView(
+                        timer = activeFocusedTimer,
+                        otherTimers = timers.filter { it.id != activeFocusedTimer.id },
+                        nowEpochMs = nowEpochMs,
+                        onPauseOrResume = onPauseOrResume,
+                        onCancel = { id ->
+                            onCancelTimer(id)
+                            if (id == activeFocusedTimer.id) {
+                                focusedTimerId = null
+                            }
+                        },
+                        onSelectTimer = { id -> focusedTimerId = id }
+                    )
+                }
+            } else {
+                // Setup + Active Timers List + Recents
+                LazyColumn(modifier = Modifier.fillMaxSize()) {
                 item {
                     Text(
                         text = "Timers",
@@ -326,17 +344,19 @@ fun TimersScreen(
                         IosDivider(startIndent = 16.dp)
                     }
                     items(timers, key = { "active_${it.id}" }) { timer ->
-                        CompactActiveTimerRow(
-                            timer = timer,
-                            nowEpochMs = nowEpochMs,
-                            onClick = {
-                                focusedTimerId = timer.id
-                                forceSetupView = false
-                            },
-                            onPauseOrResume = { onPauseOrResume(timer.id) },
-                            onCancel = { onCancelTimer(timer.id) }
-                        )
-                        IosDivider(startIndent = 16.dp)
+                        Column(modifier = Modifier.animateItem()) {
+                            CompactActiveTimerRow(
+                                timer = timer,
+                                nowEpochMs = nowEpochMs,
+                                onClick = {
+                                    focusedTimerId = timer.id
+                                    forceSetupView = false
+                                },
+                                onPauseOrResume = { onPauseOrResume(timer.id) },
+                                onCancel = { onCancelTimer(timer.id) }
+                            )
+                            IosDivider(startIndent = 16.dp)
+                        }
                     }
                 }
 
@@ -354,28 +374,31 @@ fun TimersScreen(
                         IosDivider(startIndent = 16.dp)
                     }
                     items(recentTimers, key = { "recent_${it.id}" }) { recent ->
-                        RecentTimerRow(
-                            recent = recent,
-                            onStart = {
-                                val newId = onStartTimer(
-                                    recent.durationMs,
-                                    recent.label,
-                                    recent.soundUri,
-                                    recent.soundTitle,
-                                    recent.stopPlayingOnEnd
-                                )
-                                if (newId != null) {
-                                    focusedTimerId = newId
-                                    forceSetupView = false
-                                }
-                            },
-                            onRemove = { onRemoveRecent(recent.id) }
-                        )
-                        IosDivider(startIndent = 16.dp)
+                        Column(modifier = Modifier.animateItem()) {
+                            RecentTimerRow(
+                                recent = recent,
+                                onStart = {
+                                    val newId = onStartTimer(
+                                        recent.durationMs,
+                                        recent.label,
+                                        recent.soundUri,
+                                        recent.soundTitle,
+                                        recent.stopPlayingOnEnd
+                                    )
+                                    if (newId != null) {
+                                        focusedTimerId = newId
+                                        forceSetupView = false
+                                    }
+                                },
+                                onRemove = { onRemoveRecent(recent.id) }
+                            )
+                            IosDivider(startIndent = 16.dp)
+                        }
                     }
                 }
 
                 item { Spacer(modifier = Modifier.height(32.dp)) }
+                }
             }
         }
     }
