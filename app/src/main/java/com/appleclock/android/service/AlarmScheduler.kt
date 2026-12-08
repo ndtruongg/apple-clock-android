@@ -68,8 +68,8 @@ class AlarmScheduler(private val context: Context) {
     }
 
     fun cancelAlarm(alarmId: Long) {
-        cancelRequest(alarmRequestCode(alarmId))
-        cancelRequest(snoozeRequestCode(alarmId))
+        cancelRequest(alarmRequestCode(alarmId), AlarmReceiver.ACTION_ALARM_TRIGGER)
+        cancelRequest(snoozeRequestCode(alarmId), AlarmReceiver.ACTION_ALARM_TRIGGER)
     }
 
     fun scheduleSleepWakeUp(schedule: SleepSchedule) {
@@ -115,7 +115,7 @@ class AlarmScheduler(private val context: Context) {
     }
 
     fun cancelTimer(timerId: Long) {
-        cancelRequest(timerRequestCode(timerId))
+        cancelRequest(timerRequestCode(timerId), AlarmReceiver.ACTION_TIMER_TRIGGER)
     }
 
     fun rescheduleAll(repository: ClockRepository) {
@@ -169,8 +169,10 @@ class AlarmScheduler(private val context: Context) {
         }
     }
 
-    private fun cancelRequest(requestCode: Int) {
-        val intent = Intent(context, AlarmReceiver::class.java)
+    private fun cancelRequest(requestCode: Int, action: String) {
+        val intent = Intent(context, AlarmReceiver::class.java).apply {
+            this.action = action
+        }
         val pendingIntent = PendingIntent.getBroadcast(
             context,
             requestCode,

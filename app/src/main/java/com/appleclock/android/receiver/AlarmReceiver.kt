@@ -25,23 +25,23 @@ class AlarmReceiver : BroadcastReceiver() {
                 if (!isSnooze) {
                     if (isSleepAlarm) {
                         val sleep = repository.sleepSchedule.value
-                        if (sleep.enabled) {
-                            if (sleep.activeDays.isNotEmpty()) {
-                                scheduler.scheduleSleepWakeUp(sleep)
-                            } else {
-                                repository.updateSleepSchedule(sleep.copy(enabled = false))
-                            }
+                        if (!sleep.enabled) return
+                        if (sleep.activeDays.isNotEmpty()) {
+                            scheduler.scheduleSleepWakeUp(sleep)
+                        } else {
+                            repository.updateSleepSchedule(sleep.copy(enabled = false))
                         }
                     } else {
                         val alarm = repository.getAlarmById(alarmId)
-                        if (alarm != null && alarm.enabled) {
-                            if (alarm.repeatDays.isNotEmpty()) {
-                                scheduler.scheduleAlarm(alarm)
-                            } else {
-                                repository.setAlarmEnabled(alarmId, false)
-                            }
+                        if (alarm == null || !alarm.enabled) return
+                        if (alarm.repeatDays.isNotEmpty()) {
+                            scheduler.scheduleAlarm(alarm)
+                        } else {
+                            repository.setAlarmEnabled(alarmId, false)
                         }
                     }
+                } else if (!isSleepAlarm && repository.getAlarmById(alarmId) == null) {
+                    return
                 }
 
                 startRingingService(context, intent)
@@ -49,6 +49,8 @@ class AlarmReceiver : BroadcastReceiver() {
 
             ACTION_TIMER_TRIGGER -> {
                 val timerId = intent.getLongExtra(EXTRA_ID, -1L)
+                val existingTimer = repository.getTimerById(timerId)
+                if (existingTimer != null && existingTimer.state != TimerState.RUNNING) return
                 repository.removeTimer(timerId)
                 val stillActive = repository.timers.value.any {
                     it.state == TimerState.RUNNING || it.state == TimerState.PAUSED

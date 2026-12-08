@@ -71,197 +71,196 @@
 37-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:22:9-56
 38        android:supportsRtl="true"
 38-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:23:9-35
-39        android:testOnly="true"
-40        android:theme="@style/Theme.AppleClock" >
-40-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:24:9-48
-41        <activity
-41-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:26:9-35:20
-42            android:name="com.appleclock.android.MainActivity"
-42-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:27:13-41
-43            android:exported="true"
-43-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:28:13-36
-44            android:launchMode="singleTop"
-44-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:29:13-43
-45            android:theme="@style/Theme.AppleClock" >
-45-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:30:13-52
-46            <intent-filter>
-46-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:31:13-34:29
-47                <action android:name="android.intent.action.MAIN" />
-47-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:32:17-69
-47-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:32:25-66
-48
-49                <category android:name="android.intent.category.LAUNCHER" />
-49-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:33:17-77
-49-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:33:27-74
-50            </intent-filter>
-51        </activity>
-52        <activity
-52-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:37:9-45:43
-53            android:name="com.appleclock.android.ui.ringing.AlarmRingingActivity"
-53-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:38:13-60
-54            android:excludeFromRecents="true"
-54-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:39:13-46
-55            android:exported="false"
-55-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:40:13-37
-56            android:launchMode="singleInstance"
-56-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:41:13-48
-57            android:showForAllUsers="true"
-57-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:42:13-43
-58            android:showOnLockScreen="true"
-58-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:43:13-44
-59            android:theme="@style/Theme.AppleClock"
-59-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:44:13-52
-60            android:turnScreenOn="true" />
-60-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:45:13-40
-61
-62        <receiver
-62-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:47:9-49:40
-63            android:name="com.appleclock.android.receiver.AlarmReceiver"
-63-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:48:13-51
-64            android:exported="false" />
-64-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:49:13-37
-65        <receiver
-65-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:51:9-60:20
-66            android:name="com.appleclock.android.receiver.BootReceiver"
-66-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:52:13-50
-67            android:exported="true" >
-67-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:53:13-36
-68            <intent-filter>
-68-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:54:13-59:29
-69                <action android:name="android.intent.action.BOOT_COMPLETED" />
-69-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:55:17-79
-69-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:55:25-76
-70                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
-70-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:56:17-86
-70-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:56:25-83
-71                <action android:name="android.intent.action.TIME_SET" />
-71-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:57:17-73
-71-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:57:25-70
-72                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
-72-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:58:17-81
-72-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:58:25-78
-73            </intent-filter>
-74        </receiver>
-75
-76        <service
-76-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:62:9-65:61
-77            android:name="com.appleclock.android.service.AlarmRingingService"
-77-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:63:13-56
-78            android:exported="false"
-78-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:64:13-37
-79            android:foregroundServiceType="mediaPlayback" />
-79-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:65:13-58
-80        <service
-80-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:67:9-74:19
-81            android:name="com.appleclock.android.service.TimerForegroundService"
-81-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:68:13-59
-82            android:exported="false"
-82-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:69:13-37
-83            android:foregroundServiceType="specialUse" >
-83-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:70:13-55
-84            <property
-84-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:71:13-73:71
-85                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
-85-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:72:17-76
-86                android:value="Active countdown timer notification" />
-86-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:73:17-68
-87        </service>
-88        <service
-88-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:76:9-83:19
-89            android:name="com.appleclock.android.service.StopwatchForegroundService"
-89-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:77:13-63
-90            android:exported="false"
-90-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:78:13-37
-91            android:foregroundServiceType="specialUse" >
-91-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:79:13-55
-92            <property
-92-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:71:13-73:71
-93                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
-93-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:72:17-76
-94                android:value="Active stopwatch live notification" />
-94-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:73:17-68
-95        </service>
-96
-97        <activity
-97-->[androidx.compose.ui:ui-tooling-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/52e1fb406921a99742c50bf99e37d2aa/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
-98            android:name="androidx.compose.ui.tooling.PreviewActivity"
-98-->[androidx.compose.ui:ui-tooling-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/52e1fb406921a99742c50bf99e37d2aa/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
-99            android:exported="true" />
-99-->[androidx.compose.ui:ui-tooling-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/52e1fb406921a99742c50bf99e37d2aa/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
-100        <activity
-100-->[androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:23:9-26:79
-101            android:name="androidx.activity.ComponentActivity"
-101-->[androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:24:13-63
-102            android:exported="true"
-102-->[androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:25:13-36
-103            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
-103-->[androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:26:13-76
-104
-105        <provider
-105-->[androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
-106            android:name="androidx.startup.InitializationProvider"
-106-->[androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
-107            android:authorities="com.appleclock.android.androidx-startup"
-107-->[androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
-108            android:exported="false" >
-108-->[androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
-109            <meta-data
-109-->[androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
-110                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-110-->[androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
-111                android:value="androidx.startup" />
-111-->[androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
-112            <meta-data
-112-->[androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:29:13-31:52
-113                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-113-->[androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:30:17-78
-114                android:value="androidx.startup" />
-114-->[androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:31:17-49
-115            <meta-data
-115-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
-116                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-116-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
-117                android:value="androidx.startup" />
-117-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
-118        </provider>
-119
-120        <receiver
-120-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
-121            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-121-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
-122            android:directBootAware="false"
-122-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
-123            android:enabled="true"
-123-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
-124            android:exported="true"
-124-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
-125            android:permission="android.permission.DUMP" >
-125-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
-126            <intent-filter>
-126-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
-127                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-127-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
-127-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
-128            </intent-filter>
-129            <intent-filter>
-129-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
-130                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-130-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
-130-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
-131            </intent-filter>
-132            <intent-filter>
-132-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
-133                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-133-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
-133-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
-134            </intent-filter>
-135            <intent-filter>
-135-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
-136                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-136-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
-136-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
-137            </intent-filter>
-138        </receiver>
-139    </application>
-140
-141</manifest>
+39        android:theme="@style/Theme.AppleClock" >
+39-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:24:9-48
+40        <activity
+40-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:26:9-35:20
+41            android:name="com.appleclock.android.MainActivity"
+41-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:27:13-41
+42            android:exported="true"
+42-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:28:13-36
+43            android:launchMode="singleTop"
+43-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:29:13-43
+44            android:theme="@style/Theme.AppleClock" >
+44-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:30:13-52
+45            <intent-filter>
+45-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:31:13-34:29
+46                <action android:name="android.intent.action.MAIN" />
+46-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:32:17-69
+46-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:32:25-66
+47
+48                <category android:name="android.intent.category.LAUNCHER" />
+48-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:33:17-77
+48-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:33:27-74
+49            </intent-filter>
+50        </activity>
+51        <activity
+51-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:37:9-45:43
+52            android:name="com.appleclock.android.ui.ringing.AlarmRingingActivity"
+52-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:38:13-60
+53            android:excludeFromRecents="true"
+53-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:39:13-46
+54            android:exported="false"
+54-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:40:13-37
+55            android:launchMode="singleInstance"
+55-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:41:13-48
+56            android:showForAllUsers="true"
+56-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:42:13-43
+57            android:showOnLockScreen="true"
+57-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:43:13-44
+58            android:theme="@style/Theme.AppleClock"
+58-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:44:13-52
+59            android:turnScreenOn="true" />
+59-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:45:13-40
+60
+61        <receiver
+61-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:47:9-49:40
+62            android:name="com.appleclock.android.receiver.AlarmReceiver"
+62-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:48:13-51
+63            android:exported="false" />
+63-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:49:13-37
+64        <receiver
+64-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:51:9-60:20
+65            android:name="com.appleclock.android.receiver.BootReceiver"
+65-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:52:13-50
+66            android:exported="true" >
+66-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:53:13-36
+67            <intent-filter>
+67-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:54:13-59:29
+68                <action android:name="android.intent.action.BOOT_COMPLETED" />
+68-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:55:17-79
+68-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:55:25-76
+69                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+69-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:56:17-86
+69-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:56:25-83
+70                <action android:name="android.intent.action.TIME_SET" />
+70-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:57:17-73
+70-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:57:25-70
+71                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+71-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:58:17-81
+71-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:58:25-78
+72            </intent-filter>
+73        </receiver>
+74
+75        <service
+75-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:62:9-65:61
+76            android:name="com.appleclock.android.service.AlarmRingingService"
+76-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:63:13-56
+77            android:exported="false"
+77-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:64:13-37
+78            android:foregroundServiceType="mediaPlayback" />
+78-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:65:13-58
+79        <service
+79-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:67:9-74:19
+80            android:name="com.appleclock.android.service.TimerForegroundService"
+80-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:68:13-59
+81            android:exported="false"
+81-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:69:13-37
+82            android:foregroundServiceType="specialUse" >
+82-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:70:13-55
+83            <property
+83-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:71:13-73:71
+84                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+84-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:72:17-76
+85                android:value="Active countdown timer notification" />
+85-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:73:17-68
+86        </service>
+87        <service
+87-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:76:9-83:19
+88            android:name="com.appleclock.android.service.StopwatchForegroundService"
+88-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:77:13-63
+89            android:exported="false"
+89-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:78:13-37
+90            android:foregroundServiceType="specialUse" >
+90-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:79:13-55
+91            <property
+91-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:71:13-73:71
+92                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+92-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:72:17-76
+93                android:value="Active stopwatch live notification" />
+93-->/Users/truong/Development/apple-clock-android/app/src/main/AndroidManifest.xml:73:17-68
+94        </service>
+95
+96        <activity
+96-->[androidx.compose.ui:ui-tooling-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/52e1fb406921a99742c50bf99e37d2aa/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+97            android:name="androidx.compose.ui.tooling.PreviewActivity"
+97-->[androidx.compose.ui:ui-tooling-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/52e1fb406921a99742c50bf99e37d2aa/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+98            android:exported="true" />
+98-->[androidx.compose.ui:ui-tooling-android:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/52e1fb406921a99742c50bf99e37d2aa/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+99        <activity
+99-->[androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:23:9-26:79
+100            android:name="androidx.activity.ComponentActivity"
+100-->[androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:24:13-63
+101            android:exported="true"
+101-->[androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:25:13-36
+102            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+102-->[androidx.compose.ui:ui-test-manifest:1.8.1] /Users/truong/.gradle/caches/8.13/transforms/0095119fad501fc694d4e23939904022/transformed/ui-test-manifest-1.8.1/AndroidManifest.xml:26:13-76
+103
+104        <provider
+104-->[androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+105            android:name="androidx.startup.InitializationProvider"
+105-->[androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+106            android:authorities="com.appleclock.android.androidx-startup"
+106-->[androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+107            android:exported="false" >
+107-->[androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+108            <meta-data
+108-->[androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+109                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+109-->[androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+110                android:value="androidx.startup" />
+110-->[androidx.emoji2:emoji2:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/28f5b16f952403d0158adfc3cec12f1b/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+111            <meta-data
+111-->[androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:29:13-31:52
+112                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+112-->[androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:30:17-78
+113                android:value="androidx.startup" />
+113-->[androidx.lifecycle:lifecycle-process:2.9.0] /Users/truong/.gradle/caches/8.13/transforms/c9694d39cda515194d9859d73436d37a/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:31:17-49
+114            <meta-data
+114-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+115                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+115-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+116                android:value="androidx.startup" />
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+117        </provider>
+118
+119        <receiver
+119-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+120            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+121            android:directBootAware="false"
+121-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+122            android:enabled="true"
+122-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+123            android:exported="true"
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+124            android:permission="android.permission.DUMP" >
+124-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+126                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+127            </intent-filter>
+128            <intent-filter>
+128-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+129                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+129-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+129-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+130            </intent-filter>
+131            <intent-filter>
+131-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+132                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+132-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+132-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+133            </intent-filter>
+134            <intent-filter>
+134-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+135                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+135-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+135-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/truong/.gradle/caches/8.13/transforms/f0e9ac283212ea920937884516d1351b/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+136            </intent-filter>
+137        </receiver>
+138    </application>
+139
+140</manifest>
